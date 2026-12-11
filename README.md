@@ -1,5 +1,10 @@
 # Pakistan Crop Price Predictor
 
+## Summary
+This project helps farmers in Pakistan predict crop prices using AI. It uses past prices, weather and season data to give a simple price prediction so farmers can decide when to sell their crops for better profit.
+
+## Problem
+
 ## Problem In Pakistan, farmers do not know what will be the price of their crop like wheat, cotton and mango next month. Sometimes they sell too cheap and face loss.
 
 ## Solution
