@@ -1,7 +1,6 @@
 # Pakistan Crop Price Predictor
 
-## Problem
-In Pakistan, farmers do not know what will be the price of their crop like wheat, cotton and mango next month. Sometimes they sell too cheap and face loss.
+## Problem In Pakistan, farmers do not know what will be the price of their crop like wheat, cotton and mango next month. Sometimes they sell too cheap and face loss.
 
 ## Solution
 I will build a machine learning model to predict crop price in Pakistan.
