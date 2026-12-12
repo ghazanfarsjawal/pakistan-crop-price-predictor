@@ -3,7 +3,6 @@
 ## Summary
 This project helps farmers in Pakistan predict crop prices using AI. It uses past prices, weather and season data to give a simple price prediction so farmers can decide when to sell their crops for better profit.
 
-## Problem
 
 ## Problem In Pakistan, farmers do not know what will be the price of their crop like wheat, cotton and mango next month. Sometimes they sell too cheap and face loss.
 
@@ -33,3 +32,5 @@ It learns from past prices and weather data to predict new prices, instead of us
 ## Future Work
 - Add nearest neighbor method for similar cities
 - Add a mobile app where farmer enters crop and city and gets price
+## Course Project
+This project was created as part of the Building AI course by Elements of AI.
